@@ -1,0 +1,27 @@
+Welcome to the SkywarsReloaded wiki. This will provide all the necessary information to install, setup, configure and debug the SkywarsReloaded plugin.
+
+***
+
+# Installation
+
+Installation is simple.
+1. Head over to the [download page](https://www.spigotmc.org/resources/skywarsreloaded-updated-recoded-1-16-support-new-features-1-8x-1-16x.69436/).
+2. Click the "Download Now" button.
+3. Select the correct version for your Minecraft server.
+4. Copy the file to your "plugins" folder.
+5. Start the Minecraft server
+
+# Support
+Are you having trouble running the plugin? Here are your best options to resolve your issues.
+## Using the wiki
+_First, check out our most common problems page. (Coming soon)_
+## Using discord
+If the wiki isn't providing what you need, you may join our discord server. _(link after important steps below)_
+Before joining, make sure that you have tried fixing the problem using the wiki. We will redirect you back to the wiki if your issue is already discussed here.
+**Additionally, when asking for help, provide the necessary context required for people to help you.** 
+This includes:
+1. Logs (most important part usually). We request that you use our ["custom paste" website](https://my.gaagjescraft.net/paste) to submit your logs
+2. Partial logs are harder to work with than your entire log file, we need the most information about what's happening
+3. An image or recording of your problem in-game, if possible.
+4. A description of what you have already tried.. We don't want to waste your time.
+[Discord server link here](https://discord.gg/QPeGAH) and ask for help.
