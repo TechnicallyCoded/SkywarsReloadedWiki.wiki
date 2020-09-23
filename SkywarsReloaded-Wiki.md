@@ -11,6 +11,8 @@ Installation is simple.
 4. Copy the file to your "plugins" folder.
 5. Start the Minecraft server
 
+***
+
 # Support
 Are you having trouble running the plugin? Here are your best options to resolve your issues.
 ## Using the wiki
@@ -26,4 +28,4 @@ This includes:
 3. An image or recording of your problem in-game, if possible.
 4. A description of what you have already tried.. We don't want to waste your time.
 
-[DISCORD INVITE LINK](https://discord.gg/QPeGAH)
+[\[DISCORD INVITE LINK\]](https://discord.gg/QPeGAH)
