@@ -1,14 +1,14 @@
 * Introduction
 * Installation
 * Setup
-** Bukkit/Spigot
-** Bungeecord
+* * Bukkit/Spigot
+* * Bungeecord
 * Commands
-** Players
-** Admins
-** Maps
-** Kits
-** Parties
+* * Players
+* * Admins
+* * Maps
+* * Kits
+* * Parties
 * Permissions
 ** Permission Groups
 ** Players
