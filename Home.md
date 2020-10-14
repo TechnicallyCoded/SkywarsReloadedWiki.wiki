@@ -55,7 +55,7 @@ If the wiki isn't providing what you need, you may join our discord server and a
 
 Before joining, make sure that you have tried fixing the problem using the wiki. We will redirect you back to the wiki if your issue is already discussed here.
 **Additionally, when asking for help, provide the necessary context required for people to help you.** 
-This includes:
+This includes one or more of the following:
 1. Logs (most important part usually). We recommend that you use our own *["paste" website](https://my.gaagjescraft.net/paste)* to submit your logs
 2. Partial logs are harder to work with than your entire log file, we need the most information about what's happening
 3. An image or recording of your problem in-game, if possible.
