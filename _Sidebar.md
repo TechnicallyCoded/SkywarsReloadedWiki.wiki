@@ -25,4 +25,4 @@
     * [Kits]
     * [Maps]
 * [3rd Party Integrations]
-  * [Placeholder API](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/3rdpartyintegrations/placeholderapi)
+  * [Placeholder API](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/3rdpartyintegrations#placeholderapi)
