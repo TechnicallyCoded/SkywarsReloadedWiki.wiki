@@ -2,21 +2,21 @@
 * [Installation](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/#installation)
 * [Support](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/#support)
 * [Setup](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/setup)
-  * [Bukkit/Spigot]
-  * [Bungeecord]
-* [Commands]
-  * [Players]
-  * [Admins]
-  * [Maps]
-  * [Kits]
-  * [Parties]
-* [Permissions]
-  * [Permission Groups]
-  * [Players]
-  * [Admins]
-  * [Maps]
-  * [Kits]
-  * [Parties]
+  * [Bukkit/Spigot](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/setup#bukkit-spigot)
+  * [Bungeecord](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/setup#bungeecord)
+* [Commands](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/commands)
+  * [Players](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/commands#player-commands)
+  * [Admins](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/commands#admin-commands)
+  * [Maps](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/commands#map-commands)
+  * [Kits](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/commands#kit-commands)
+  * [Parties](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/commands#party-commands)
+* [Permissions](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/permissions)
+  * [Permission Groups](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/permissions#permission-groups)
+  * [Players](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/permissions#player-permissions)
+  * [Admins](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/permissions#admin-permissions)
+  * [Maps](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/permissions#map-permissions)
+  * [Kits](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/permissions#kit-permissions)
+  * [Parties](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/permissions#party-permissions)
 * [Customization]
   * [Configuration Files]
     * [Main config]
