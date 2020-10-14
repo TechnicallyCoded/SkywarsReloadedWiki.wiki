@@ -43,6 +43,10 @@ Installation is simple.
 * SlimeWorldManager
 * PartyAndFriends (for bungeecord installations)
 
+## Commands & Permissions
+* List of available commands *[\[here\]](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/commands)*
+* List of permissions *[\[here\]](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/permissions)*
+
 ## Support
 Are you having trouble running the plugin? Here are your best options to resolve your issues.
 ### Using the wiki
