@@ -7,7 +7,7 @@ Welcome to the SkywarsReloaded wiki. This will provide all the necessary informa
 
 ## Introduction
 
-Link to the spigot download page: *[SkywarsReloaded UPDATED | Recoded| 1.16 Support!](https://www.spigotmc.org/resources/skywarsreloaded-updated-recoded-1-16-support-new-features-1-8x-1-16x.69436/)*
+Link to the spigot download page: *[SkywarsReloaded UPDATED | Recoded | 1.16 Support!](https://www.spigotmc.org/resources/skywarsreloaded-updated-recoded-1-16-support-new-features-1-8x-1-16x.69436/)*
 
 Link to the SkywarsReloaded source code: *[https://github.com/lukasvdgaag/SkyWarsReloaded](https://github.com/lukasvdgaag/SkyWarsReloaded)*
 
@@ -27,10 +27,10 @@ Installation is simple.
 7. Done!
 
 ## Dependencies
-### Required
+**Required**
 *Skywars requires the following plugins*
 * WorldEdit
-### Optional
+**Optional**
 *Skywars uses the following plugins but does not require them for the basic functions*
 * Skywars-Extention
 * Vault
