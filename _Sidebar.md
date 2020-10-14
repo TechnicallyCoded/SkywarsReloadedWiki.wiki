@@ -24,5 +24,5 @@
     * [Cages]
     * [Kits]
     * [Maps]
-* [3rd Party Integrations]
-  * [Placeholder API](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/3rdpartyintegrations#placeholderapi)
+* [3rd Party Integrations](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/3rd-Party-Integrations)
+  * [Placeholder API](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/3rd-Party-Integrations#placeholderapi)
