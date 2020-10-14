@@ -22,7 +22,7 @@ Installation is simple.
 * WorldEdit
 ### Optional
 *Skywars uses the following plugins but does not require them for the basic functions*
-* Skywars-Exention
+* Skywars-Extention
 * Vault
 * HolographicDisplays
 * PlaceholderAPI
