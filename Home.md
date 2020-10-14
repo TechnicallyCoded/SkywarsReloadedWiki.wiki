@@ -3,20 +3,38 @@ Welcome to the SkywarsReloaded wiki. This will provide all the necessary informa
 
 ***
 
-# Installation
+## Installation
 
 Installation is simple.
 1. Head over to the *[download page](https://www.spigotmc.org/resources/skywarsreloaded-updated-recoded-1-16-support-new-features-1-8x-1-16x.69436/)*.
 2. Click the "Download Now" button.
 3. Select the correct version for your Minecraft server.
-4. Download the required *[dependencies](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/SkywarsReloaded-Wiki#dependencies)*
+4. Download the required *[dependencies](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/#dependencies)*
 5. Copy the files to your "plugins" folder.
 6. Start the Minecraft server
 7. Done!
 
 ***
 
-# Support
+## Dependencies
+### Required
+Skywars requires the following plugins
+* WorldEdit
+### Optional
+Skywars uses the following plugins but does not require them for the basic functions
+* Skywars-Exention
+* Vault
+* HolographicDisplays
+* PlaceholderAPI
+* Multiverse-Core
+* MVdWPlaceholderAPI
+* PerWorldInventory
+* SlimeWorldManager
+* PartyAndFriends (for bungeecord installations)
+
+***
+
+## Support
 Are you having trouble running the plugin? Here are your best options to resolve your issues.
 ## Using the wiki
 _First, check out our most common problems page. (Coming soon)_
