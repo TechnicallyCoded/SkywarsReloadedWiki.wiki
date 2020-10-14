@@ -1,7 +1,16 @@
-# SkywarsReloaded Wiki
-Welcome to the SkywarsReloaded wiki. This will provide all the necessary information to install, setup, configure and debug the SkywarsReloaded plugin.
+# SkywarsReloaded Wiki (SkywarsReloaded UPDATED | 1.16 Support! | New features! | 1.8x - 1.16x)
+Welcome to the SkywarsReloaded wiki. This will provide all the necessary information to install, setup, configure and debug the SkywarsReloaded Updated plugin.
 
 ***
+
+## Introduction
+
+Link to the plugin download page: *[SkywarsReloaded UPDATED | Recoded| 1.16 Support!](https://www.spigotmc.org/resources/skywarsreloaded-updated-recoded-1-16-support-new-features-1-8x-1-16x.69436/)*
+Link to the SkywarsReloaded source code: *[https://github.com/lukasvdgaag/SkyWarsReloaded](https://github.com/lukasvdgaag/SkyWarsReloaded)*
+
+This plugin is based off the of the old SkywarsReloaded plugin (4.1.3), but adds more features, fixes, and 1.14-1.16 support!
+You can just update to this version without removing any of your current Skywars files. Everything works the same.
+Please note that the official/old Skywars plugin is no longer maintained. We will, however, continue to maintain this version until further notice!
 
 ## Installation
 
