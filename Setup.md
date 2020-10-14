@@ -1,6 +1,6 @@
 # Setup steps for Bukkit/Spigot
 ***
-1. **Before we start:** If you haven't already, follow the __[Installation Steps](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/SkywarsReloaded-Wiki#Installation)__ before setting up the plugin to be used.
+1. **Before we start:** If you haven't already, follow the __[Installation Steps](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/#installation)__ before setting up the plugin to be used.
 2. **Set the spawn location:** Move to the world that will act as your Skywars Hub and type `/sw spawn`
 3. **Create a new arena/map OR import an existing world as an arena:**
     * To create a new arena: `/swm create <name>` (replace `<name>` by a **unique** name for the arena)
