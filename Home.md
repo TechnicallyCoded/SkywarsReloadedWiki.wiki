@@ -25,7 +25,7 @@ Installation is simple.
 5. Copy the files to your "plugins" folder.
 6. Start the Minecraft server
 7. Done! 
-(Make sure to follow the *[Setup Steps]((https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/setup)*
+(Make sure to follow the *[Setup Steps](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/setup)*)
 
 ## Dependencies
 
