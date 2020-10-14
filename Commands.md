@@ -24,14 +24,15 @@
 * **/sw updatetop** - Forces an update of the leaderboards.
 * **/sw hologram [stat] [format]** - Adds a hologram at your eye location.
 * **/sw holoremove** - Removes the closest hologram leaderboard.
-Kit Commands
+
+## Kit Commands
 
 * **/swkit create [kitname]** - Create a kit using the items in your inventory
 * **/swkit enable [kitname]** - Toggles whether the kit is enabled or disabled
 * **/swkit icon [kitname]** - Sets the icon for the kit to the itemstack in your hand
 * **/swkit lockicon [kitname]** - Sets the locked icon for the kit to the itemstack in your hand
 * **/swkit perm [kitname]** - Toggles whether a permission is needed to unlock the kit
-* **/swkit list: Lists all kits
+* **/swkit list** - Lists all kits
 * **/swkit load [kitname]** - Clears your inventory and loads the kit into your inventory
 * **/swkit lore [kitname] [number] [lore]** - Used to set up to 16 lines of lore and locked lore. <number> can be between 1 and 16 or the string "locked". Can include color codes.
 * **/swkit name [kitname] [displayname]** - Sets the display name for the kit. Can include color codes.
@@ -45,7 +46,7 @@ Kit Commands
 * **/swmap create [mapname]** - Creates a map named [mapname]
 * **/swmap edit [mapname]** - Opens a map named [mapname] for editing
 * **/swmap delete [mapname]** - Deletes a map named [mapname]
-* **/swmap list: Lists available maps
+* **/swmap list** - Lists available maps
 * **/swmap register [mapname]** - Registers a map named [mapname]
 * **/swmap unregister [mapname]** - Unregisters a map named [mapname]
 * **/swmap save [mapname]** - Saves an open map named [mapname]
