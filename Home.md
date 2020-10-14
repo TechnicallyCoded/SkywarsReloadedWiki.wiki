@@ -36,9 +36,9 @@ Skywars uses the following plugins but does not require them for the basic funct
 
 ## Support
 Are you having trouble running the plugin? Here are your best options to resolve your issues.
-## Using the wiki
+### Using the wiki
 _First, check out our most common problems page. (Coming soon)_
-## Using discord
+### Using discord
 If the wiki isn't providing what you need, you may join our discord server and ask for help.. _(link after important steps below)_
 
 Before joining, make sure that you have tried fixing the problem using the wiki. We will redirect you back to the wiki if your issue is already discussed here.
