@@ -18,10 +18,10 @@ Installation is simple.
 
 ## Dependencies
 ### Required
-Skywars requires the following plugins
+*Skywars requires the following plugins*
 * WorldEdit
 ### Optional
-Skywars uses the following plugins but does not require them for the basic functions
+*Skywars uses the following plugins but does not require them for the basic functions*
 * Skywars-Exention
 * Vault
 * HolographicDisplays
@@ -44,7 +44,7 @@ If the wiki isn't providing what you need, you may join our discord server and a
 Before joining, make sure that you have tried fixing the problem using the wiki. We will redirect you back to the wiki if your issue is already discussed here.
 **Additionally, when asking for help, provide the necessary context required for people to help you.** 
 This includes:
-1. Logs (most important part usually). We recommend that you use our *["custom paste" website](https://my.gaagjescraft.net/paste)* to submit your logs
+1. Logs (most important part usually). We recommend that you use our own *["paste" website](https://my.gaagjescraft.net/paste)* to submit your logs
 2. Partial logs are harder to work with than your entire log file, we need the most information about what's happening
 3. An image or recording of your problem in-game, if possible.
 4. A description of what you have already tried.. We don't want to waste your time.
