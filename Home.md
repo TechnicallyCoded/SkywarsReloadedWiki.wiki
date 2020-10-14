@@ -31,6 +31,7 @@ Installation is simple.
 
 **Required Plugins:** *Skywars requires the following plugins*
 * WorldEdit
+
 **Optional Plugins:** *Skywars can use the following plugins but does not require them for the basic functions*
 * Skywars-Extention
 * Vault
