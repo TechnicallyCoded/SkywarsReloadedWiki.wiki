@@ -1,6 +1,6 @@
  # PlaceholderAPI
 ***
-The SkywarsReloaded plugin offers numerous placeholders
+The SkywarsReloaded plugin offers the following placeholders (this requires the PlaceholderAPI and a plugin compatible with PAPI)
 * **%swr_elo%** - The ELO of the player
 * **%swr_wins%** - The number of wins for the player
 * **%swr_losses%** - The number of losses for the player
