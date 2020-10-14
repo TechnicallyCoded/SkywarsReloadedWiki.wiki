@@ -38,7 +38,7 @@
 * **sw.winsound.[name]** - Allows a player you use a win sound without having the required level. [name] represents the “key” for the win sound in the winsounds.yml.
 * **sw.taunt.[name]** - Allows a player you use a taunt without having the required level. [name] represents the “key” for the taunt in the taunts.yml.
 
-The "key" for each effect/sound/glasscolor/taunt can be found in their respective configuration (.yml) files. The "key" in the following code sample is "custom-test-cage".
+The "key" for each effect / sound  / glasscolor / taunt can be found in their respective configuration (.yml) files. The "key" in the following code sample is "custom-test-cage". (Sample configuration values are from a modified `glasscolors.yml` configuration file)
 ```
 custom-test-cage:
     displayname: '&cTest Cage'
