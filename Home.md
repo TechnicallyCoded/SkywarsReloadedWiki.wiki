@@ -28,14 +28,14 @@ Installation is simple.
 
 ## Dependencies
 
-**Required**
+**Required Plugins:**
 
 *Skywars requires the following plugins*
 * WorldEdit
 
-**Optional**
+**Optional Plugins:**
 
-*Skywars uses the following plugins but does not require them for the basic functions*
+*Skywars can use the following plugins but does not require them for the basic functions*
 * Skywars-Extention
 * Vault
 * HolographicDisplays
