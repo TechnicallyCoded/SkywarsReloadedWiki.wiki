@@ -24,18 +24,14 @@ Installation is simple.
 4. Download the required *[dependencies](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/#dependencies)*
 5. Copy the files to your "plugins" folder.
 6. Start the Minecraft server
-7. Done!
+7. Done! 
+(Make sure to follow the *[Setup Steps]((https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/setup)*
 
 ## Dependencies
 
-**Required Plugins:**
-
-*Skywars requires the following plugins*
+**Required Plugins:** *Skywars requires the following plugins*
 * WorldEdit
-
-**Optional Plugins:**
-
-*Skywars can use the following plugins but does not require them for the basic functions*
+**Optional Plugins:** *Skywars can use the following plugins but does not require them for the basic functions*
 * Skywars-Extention
 * Vault
 * HolographicDisplays
