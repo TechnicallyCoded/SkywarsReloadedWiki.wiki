@@ -5,11 +5,13 @@ Welcome to the SkywarsReloaded wiki. This will provide all the necessary informa
 # Installation
 
 Installation is simple.
-1. Head over to the [download page](https://www.spigotmc.org/resources/skywarsreloaded-updated-recoded-1-16-support-new-features-1-8x-1-16x.69436/).
+1. Head over to the *[download page](https://www.spigotmc.org/resources/skywarsreloaded-updated-recoded-1-16-support-new-features-1-8x-1-16x.69436/)*.
 2. Click the "Download Now" button.
 3. Select the correct version for your Minecraft server.
-4. Copy the file to your "plugins" folder.
-5. Start the Minecraft server
+4. Download the required *[dependencies](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/SkywarsReloaded-Wiki#dependencies)*
+5. Copy the files to your "plugins" folder.
+6. Start the Minecraft server
+7. Done!
 
 ***
 
@@ -28,4 +30,4 @@ This includes:
 3. An image or recording of your problem in-game, if possible.
 4. A description of what you have already tried.. We don't want to waste your time.
 
-[\[DISCORD INVITE LINK\]](https://discord.gg/QPeGAH)
+*[\[DISCORD INVITE LINK\]](https://discord.gg/QPeGAH)*
