@@ -1,6 +1,6 @@
-* [Introduction](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/SkywarsReloaded-Wiki)
-* [Installation](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/SkywarsReloaded-Wiki#installation)
-* [Support](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/SkywarsReloaded-Wiki#support)
+* [Introduction](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/)
+* [Installation](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/#installation)
+* [Support](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/#support)
 * [Setup]
   * [Bukkit/Spigot]
   * [Bungeecord]
