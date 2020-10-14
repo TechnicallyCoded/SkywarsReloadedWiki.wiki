@@ -1,4 +1,5 @@
-# SkywarsReloaded Wiki (SkywarsReloaded UPDATED | 1.16 Support! | New features! | 1.8x - 1.16x)
+# SkywarsReloaded Wiki
+## (SkywarsReloaded UPDATED | 1.16 Support! | New features! | 1.8x - 1.16x)
 Welcome to the SkywarsReloaded wiki. This will provide all the necessary information to install, setup, configure and debug the SkywarsReloaded Updated plugin.
 
 ***
