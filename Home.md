@@ -1,6 +1,7 @@
 # SkywarsReloaded Wiki
-## (SkywarsReloaded UPDATED | 1.16 Support! | New features! | 1.8x - 1.16x)
+## Wiki by the staff team of SkywarsReloaded Updated 1.16.x - For version 5.3.0
 Welcome to the SkywarsReloaded wiki. This will provide all the necessary information to install, setup, configure and debug the SkywarsReloaded Updated plugin.
+(SkywarsReloaded UPDATED | 1.16 Support! | New features! | 1.8x - 1.16x)
 ***
 ![GCNT Header Logo](https://gaagjescraft.net/inc/img/logo-expanded.png)
 ***
@@ -20,7 +21,7 @@ Please note that the official/old Skywars plugin is no longer maintained. We wil
 Installation is simple.
 1. Head over to the *[download page](https://www.spigotmc.org/resources/skywarsreloaded-updated-recoded-1-16-support-new-features-1-8x-1-16x.69436/)*.
 2. Click the "Download Now" button.
-3. Select the correct version for your Minecraft server.
+3. ~~Select the correct version for your Minecraft server.~~ (As of version 5.3.0, the plugin works across all versions)
 4. Download the required *[dependencies](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/#dependencies)*
 5. Copy the files to your "plugins" folder.
 6. Start the Minecraft server
