@@ -33,3 +33,4 @@
     * [Maps]
 * [3rd Party Integrations](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/3rd-Party-Integrations)
   * [Placeholder API](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/3rd-Party-Integrations#placeholderapi)
+  * [Other](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/3rd-Party-Integrations#other-integrations)
