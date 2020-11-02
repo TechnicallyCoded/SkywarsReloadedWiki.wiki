@@ -59,8 +59,8 @@
 * **/swmap legacyload [mapname]** - This will run the scanner and you will receive messages stating chests and spawns are added. See further instruction for this command below.
 
 (The following only work if you have the SkywarsReloadedExtension)
-* **/swm import [worldName]** - Lets you import a world into Skywars as an arena. It does the legacy load itself, so do not use the legacy load command again.
-* **/swm name [mapname] [displayName]** - This will change the name of the arena to the new name provided
+* **/swmap import [worldName]** - Lets you import a world into Skywars as an arena. It does the legacy load itself, so do not use the legacy load command again.
+* **/swmap name [mapname] [displayName]** - This will change the name of the arena to the new name provided
 
 ## Party Commands
 
