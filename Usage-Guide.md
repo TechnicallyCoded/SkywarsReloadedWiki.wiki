@@ -12,8 +12,15 @@
 ## Useful tips
 * You can start a game manually using `/sw start` `(sw.start)`
 ## Creating the lobby
-* Set the skywars lobby in an existing world using `/sw setspawn` `(sw.setspawn)` 
-**(Warning! This world must be loaded before the plugin is loaded on start. Make sure that the world is the default world for the server or that it is correctly imported into MultiverseCore)**
+**Set the skywars lobby:** 
+* Set the lobby in an existing world using `/sw setspawn` `(sw.setspawn)` 
+* *(Warning! This world must be loaded before the plugin is loaded on start. Make sure that the world is the default world for the server or that it is correctly imported into MultiverseCore)*
+**Add a way for players to join the games:**
+* Make sure join items are enabled in the config.yml file
+* Make sure players have the permission to run `/sw join`
+* Add a sign in the lobby (replace `<name>` by the name of the arena) - 1st line `[sw]` - 2nd line `<name>`
+* (If you have the SkywarsExtension) Create an NPC to join an arena
+
 ## Creating maps
 You can open a world/arena to be edited in any of the following ways:
 * **By creating a new map** - `/swm create <name>` Will create a new world from scratch in a void biome and open it in edit mode
