@@ -4,7 +4,7 @@
 * [Setup](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/setup)
   * [Bukkit/Spigot](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/setup#bukkit-spigot)
   * [Bungeecord](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/setup#bungeecord)
-* [Usage Guide](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/usage-guide) (Coming Soon)
+* [Usage Guide](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/usage-guide)
   * [For the players](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/usage-guide#for-the-players)
   * [For the staff](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/usage-guide#for-the-staff)
     * [Useful tips](https://github.com/TechnicallyCoded/SkywarsReloadedWiki/wiki/usage-guide#useful-tips)
